@@ -1,0 +1,3 @@
+display_name: SCUT PPT Template
+short_description: Create editable SCUT academic PPT decks.
+default_prompt: Create an editable SCUT-style academic presentation from my materials, preserving revisions and using my templates when available.
